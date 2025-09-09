@@ -52,3 +52,5 @@ Optimize images for faster load
 Developed by Md Tufail
 
 Inspired by Indian cricket & Rohit Sharma’s achievements 🏏
+
+🔗 **Check Live:** [Rohit Sharma Mini Project](https://webpage-rohit-sharma.vercel.app/) 
